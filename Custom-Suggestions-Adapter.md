@@ -1,4 +1,5 @@
 ## Custom Suggestions Adapter
+<img src="https://github.com/mancj/MaterialSearchBar/blob/master/art/pv3.png" width="400">
 
 In this tutorial I will show you how to create a custom adapter for MaterialSearchBars suggestion list. I assume that you have some experience with the Android SDK, so I'm not explaining too basic things
 
