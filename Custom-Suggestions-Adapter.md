@@ -98,7 +98,7 @@ public class CustomSuggestionsAdapter extends SuggestionsAdapter<Product, Sugges
 
 Now we will try to understand what each method is, and will immediately write its implementation.
 
-**1. onCreateViewHolder** - Здесь нам нужно создать и возвратить экземпляр нашего `SuggestionHolder`:
+**1. onCreateViewHolder** - We need to create and return an instance of our `SuggestionHolder`:
 
 ```java
     @Override
@@ -108,7 +108,7 @@ Now we will try to understand what each method is, and will immediately write it
     }
 ```
 
-**2. onBindSuggestionHolder** - Здесь нам нужно получить из переданного объекта `Product` получить данные и привязать их к объекту `SuggestionsHolder`
+**2. onBindSuggestionHolder** - Here we need to get the data and from the `Product` objects and bind them to the `SuggestionsHolder`
 
 ```java
   @Override
