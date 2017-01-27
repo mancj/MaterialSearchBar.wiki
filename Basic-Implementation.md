@@ -1,4 +1,7 @@
- add this code to the the project level build.gradle file
+## Basic implementation
+<img src="https://github.com/mancj/MaterialSearchBar/blob/master/art/preview.gif" width="400"> 
+
+add this code to the the project level build.gradle file
 
 ```gradle
 allprojects {
