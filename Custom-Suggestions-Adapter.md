@@ -35,6 +35,7 @@ public class Product {
 
 ```
 
+---
 ### Step 2. Create ViewHolder
 Now we need to create a class that inherits from `RecyclerView.ViewHolder`. Our `ViewHolder` will perform the same functions as in `RecyclerView`. Documentation RecyclerView.ViewHolder can be read [Here](https://developer.android.com/reference/android/support/v7/widget/RecyclerView.ViewHolder.html)
 
