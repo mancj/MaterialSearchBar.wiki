@@ -2,7 +2,7 @@ Welcome to the MaterialSearchBar wiki!
 
 ### Learn how to use MaterialSearchbar:
 <br>
-**[Basic implementation](https://github.com/mancj/MaterialSearchBar/wiki/Custom-Suggestions-Adapter)**.
+**[Basic implementation](https://github.com/mancj/MaterialSearchBar/wiki/Basic-Implementation)**.
 
 Learn how to include MaterialSearchBar into your project
 
