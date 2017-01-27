@@ -1,5 +1,3 @@
-**How to include SearchBar to your project:**
-
  add this code to the the project level build.gradle file
 
 ```gradle
